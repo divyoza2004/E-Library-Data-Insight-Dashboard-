@@ -72,9 +72,9 @@ Generates several visualizations using `matplotlib` and `seaborn`:
 
 ## ▶ Demo Video
 
-<a href="https://drive.google.com/file/d/1IXbCPUZpJ1FgmP_ti8G_Ac9SJ1QiefNb/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+<a href="https://drive.google.com/file/d/1ckh-KbnOL2mkUckNZeZEpb0UNwzM7JDu/view?usp=sharing" target="_blank" rel="noopener noreferrer">
   <img src="https://img.shields.io/badge/▶-Watch%20Demo%20Video-181717?style=for-the-badge&logo=github&logoColor=white" alt="Watch Demo Video" />
-</a>
+</a
 
 ## Conclusion
 The **Library Dashboard** script provides a simple, end-to-end pipeline for turning raw library tracking data into meaningful insights. It handles data cleaning automatically, summarizes key statistics, produces a detailed text report, and visualizes trends such as category distribution, book status, signal strength, and activity patterns over time. This makes it a practical tool for librarians or administrators to monitor collection health, spot missing books, and understand usage patterns at a glance.
