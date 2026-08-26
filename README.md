@@ -70,18 +70,11 @@ Generates several visualizations using `matplotlib` and `seaborn`:
 - **Bar chart** — Books by Cabinet
 - **Heatmap** — Library activity by Day of Week vs. Month, showing when the library/system is busiest
 
-### 7. Script Execution
-At the bottom of the script:
-```python
-library = LibraryDashboard()
-if library.load_data("library_dataset_random.csv"):
-    library.calculate_statistics()
-    library.generate_report()
-    library.show_charts()
-    library.filter_books("Category == 'Fiction'")
-    library.filter_books("Status == 'Missing'")
-```
-This creates an instance of the dashboard, loads the data, and — only if loading succeeds — runs the statistics, report, charts, and two example filters (Fiction books, and Missing books).
+## ▶ Demo Video
+
+<a href="https://drive.google.com/file/d/1IXbCPUZpJ1FgmP_ti8G_Ac9SJ1QiefNb/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/▶-Watch%20Demo%20Video-181717?style=for-the-badge&logo=github&logoColor=white" alt="Watch Demo Video" />
+</a>
 
 ## Conclusion
 The **Library Dashboard** script provides a simple, end-to-end pipeline for turning raw library tracking data into meaningful insights. It handles data cleaning automatically, summarizes key statistics, produces a detailed text report, and visualizes trends such as category distribution, book status, signal strength, and activity patterns over time. This makes it a practical tool for librarians or administrators to monitor collection health, spot missing books, and understand usage patterns at a glance.
