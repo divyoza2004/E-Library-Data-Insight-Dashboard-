@@ -1,4 +1,4 @@
-# Library Dashboard
+# E-Library-Data-Insight-Dashboard
 
 ## Objective
 The **Library Dashboard** project is designed to analyze and visualize data from an RFID-based (or similar signal-based) library book tracking system. It reads book records from a CSV file, cleans and validates the data, computes summary statistics, generates a text-based report, and produces a set of charts to help library staff understand book distribution, status, and activity patterns.
